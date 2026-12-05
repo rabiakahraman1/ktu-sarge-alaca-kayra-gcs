@@ -1,0 +1,24 @@
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+metenin_sanal_ortami/
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# Çalışma zamanı log ve kayıt dosyaları
+telemetri_kayitlari.txt
+mission_log.txt
+*.log
+*.mp4
+
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store
